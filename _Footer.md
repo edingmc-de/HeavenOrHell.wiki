@@ -1,0 +1,1 @@
+Copyright (C) EdingMC 2019
